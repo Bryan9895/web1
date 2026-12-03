@@ -3,7 +3,13 @@ Desenvolvimento de Sites utilizando o material das aulas de Web1 do Instituto Fe
 
 ## Projeto final de Desenvolvimento Web I
 
-O projeto será uma simulação, no navegador, de seleção e reserva de lugares. A aplicação usará HTML, CSS e JavaScript puros. O contexto escolhido e a divisão da equipe serão registrados no README quando forem definidos.
+**Tema:** Sistema Web de Seleção e Reserva de Lugares.
+
+A aplicação vai simular, no navegador, a reserva de assentos para um evento. O usuário poderá consultar um mapa de lugares, selecionar ou desmarcar assentos disponíveis e identificar quais já estão ocupados. O projeto usará HTML, CSS e JavaScript puros, sem reservas reais.
+
+## Integrante e responsabilidades
+
+O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Bryan9895)) é o responsável pelo desenvolvimento full stack: planejamento, documentação, interface, lógica da aplicação, testes e publicação.
 
 ## Estrutura do repositório
 
