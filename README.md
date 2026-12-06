@@ -16,3 +16,10 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 - `docs/`: documento de requisitos, wireframe, planejamento JavaScript e relatório de testes.
 - `img/`: imagens usadas pela aplicação.
 - `index.html`, `style.css` e `script.js`: ficarão na raiz e serão adicionados durante as etapas de implementação.
+
+## Documentação inicial
+
+- [Documento de Requisitos Iniciais](docs/DRI.md).
+- [Planejamento das funcionalidades JavaScript](docs/planejamento-js.md).
+
+Status: planejamento. A implementação e os testes ainda não foram realizados nesta versão.
