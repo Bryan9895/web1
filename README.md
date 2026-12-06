@@ -1,5 +1,5 @@
 # web1
-Desenvolvimento de Sites utilizando o material das aulas de Web1 do Instituto Federal do Ceára - Campus Maranguape com o professor Thomaz Maia
+Desenvolvimento de Sites utilizando o material das aulas de Web1 do Instituto Federal do Ceará - Campus Maranguape com o professor Thomaz Maia
 
 ## Projeto final de Desenvolvimento Web I
 
@@ -17,9 +17,15 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 - `img/`: imagens usadas pela aplicação.
 - `index.html`, `style.css` e `script.js`: ficarão na raiz e serão adicionados durante as etapas de implementação.
 
-## Documentação inicial
+## Documentação do projeto
 
 - [Documento de Requisitos Iniciais](docs/DRI.md).
+- [Wireframe do auditório](docs/wireframe.svg).
 - [Planejamento das funcionalidades JavaScript](docs/planejamento-js.md).
+- [Relatório de validação e testes](docs/relatorio-testes.md).
 
-Status: planejamento. A implementação e os testes ainda não foram realizados nesta versão.
+## Publicação
+
+GitHub Pages: ainda não publicado. O link da aplicação deve ser acrescentado aqui na entrega final.
+
+Status: documentação e roteiro de testes preparados. A implementação é a próxima etapa; ainda não houve execução dos testes.

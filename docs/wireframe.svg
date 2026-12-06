@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 670" width="920" height="670" role="img" aria-labelledby="title desc">
+<title id="title">Wireframe da reserva de lugares no auditório</title>
+<desc id="desc">Mapa de quarenta lugares de A1 a E8, com a frente no alto e corredor entre os assentos 4 e 5. A2, B4 e D6 começam ocupados. Um painel ao lado mostra zero selecionados, botões Limpar e Confirmar e espaço para avisos.</desc>
+<defs><pattern id="occupied" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e2e8f0"/><path d="M0 6L6 0" stroke="#94a3b8" stroke-width="1"/></pattern></defs>
+<rect width="920" height="670" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="35" y="43" font-size="12" font-weight="bold">WEB I · WIREFRAME · ESTADO INICIAL</text>
+<text x="35" y="78" font-size="30" font-weight="bold">Reserva de lugares</text>
+<text x="35" y="103" font-size="16">Evento acadêmico · Auditório · Escolha até 4 assentos</text>
+<rect x="35" y="128" width="540" height="451" rx="12" fill="#fff" stroke="#94a3b8"/>
+<rect x="615" y="128" width="270" height="451" rx="12" fill="#fff" stroke="#94a3b8"/>
+<text x="55" y="153" font-size="13" font-weight="bold">MAPA DO AUDITÓRIO · RF01–RF03, RF05</text>
+<rect x="73" y="171" width="458" height="24" rx="4" fill="#dbeafe" stroke="#64748b"/>
+<text x="302" y="188" text-anchor="middle" font-size="12">PALCO · FRENTE DO AUDITÓRIO</text>
+<path d="M303 207 V462" stroke="#94a3b8" stroke-dasharray="5 5"/>
+<g><rect x="73" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="95.5" y="227" text-anchor="middle" font-size="13">A1</text><title>A1 disponível</title></g>
+<g><rect x="128" y="204" width="45" height="36" rx="4" fill="url(#occupied)" stroke="#475569"/><text x="150.5" y="227" text-anchor="middle" font-size="13">A2</text><title>A2 ocupado</title></g>
+<g><rect x="183" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="205.5" y="227" text-anchor="middle" font-size="13">A3</text><title>A3 disponível</title></g>
+<g><rect x="238" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="260.5" y="227" text-anchor="middle" font-size="13">A4</text><title>A4 disponível</title></g>
+<g><rect x="321" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="343.5" y="227" text-anchor="middle" font-size="13">A5</text><title>A5 disponível</title></g>
+<g><rect x="376" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="398.5" y="227" text-anchor="middle" font-size="13">A6</text><title>A6 disponível</title></g>
+<g><rect x="431" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="453.5" y="227" text-anchor="middle" font-size="13">A7</text><title>A7 disponível</title></g>
+<g><rect x="486" y="204" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="508.5" y="227" text-anchor="middle" font-size="13">A8</text><title>A8 disponível</title></g>
+<g><rect x="73" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="95.5" y="281" text-anchor="middle" font-size="13">B1</text><title>B1 disponível</title></g>
+<g><rect x="128" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="150.5" y="281" text-anchor="middle" font-size="13">B2</text><title>B2 disponível</title></g>
+<g><rect x="183" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="205.5" y="281" text-anchor="middle" font-size="13">B3</text><title>B3 disponível</title></g>
+<g><rect x="238" y="258" width="45" height="36" rx="4" fill="url(#occupied)" stroke="#475569"/><text x="260.5" y="281" text-anchor="middle" font-size="13">B4</text><title>B4 ocupado</title></g>
+<g><rect x="321" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="343.5" y="281" text-anchor="middle" font-size="13">B5</text><title>B5 disponível</title></g>
+<g><rect x="376" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="398.5" y="281" text-anchor="middle" font-size="13">B6</text><title>B6 disponível</title></g>
+<g><rect x="431" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="453.5" y="281" text-anchor="middle" font-size="13">B7</text><title>B7 disponível</title></g>
+<g><rect x="486" y="258" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="508.5" y="281" text-anchor="middle" font-size="13">B8</text><title>B8 disponível</title></g>
+<g><rect x="73" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="95.5" y="335" text-anchor="middle" font-size="13">C1</text><title>C1 disponível</title></g>
+<g><rect x="128" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="150.5" y="335" text-anchor="middle" font-size="13">C2</text><title>C2 disponível</title></g>
+<g><rect x="183" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="205.5" y="335" text-anchor="middle" font-size="13">C3</text><title>C3 disponível</title></g>
+<g><rect x="238" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="260.5" y="335" text-anchor="middle" font-size="13">C4</text><title>C4 disponível</title></g>
+<g><rect x="321" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="343.5" y="335" text-anchor="middle" font-size="13">C5</text><title>C5 disponível</title></g>
+<g><rect x="376" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="398.5" y="335" text-anchor="middle" font-size="13">C6</text><title>C6 disponível</title></g>
+<g><rect x="431" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="453.5" y="335" text-anchor="middle" font-size="13">C7</text><title>C7 disponível</title></g>
+<g><rect x="486" y="312" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="508.5" y="335" text-anchor="middle" font-size="13">C8</text><title>C8 disponível</title></g>
+<g><rect x="73" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="95.5" y="389" text-anchor="middle" font-size="13">D1</text><title>D1 disponível</title></g>
+<g><rect x="128" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="150.5" y="389" text-anchor="middle" font-size="13">D2</text><title>D2 disponível</title></g>
+<g><rect x="183" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="205.5" y="389" text-anchor="middle" font-size="13">D3</text><title>D3 disponível</title></g>
+<g><rect x="238" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="260.5" y="389" text-anchor="middle" font-size="13">D4</text><title>D4 disponível</title></g>
+<g><rect x="321" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="343.5" y="389" text-anchor="middle" font-size="13">D5</text><title>D5 disponível</title></g>
+<g><rect x="376" y="366" width="45" height="36" rx="4" fill="url(#occupied)" stroke="#475569"/><text x="398.5" y="389" text-anchor="middle" font-size="13">D6</text><title>D6 ocupado</title></g>
+<g><rect x="431" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="453.5" y="389" text-anchor="middle" font-size="13">D7</text><title>D7 disponível</title></g>
+<g><rect x="486" y="366" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="508.5" y="389" text-anchor="middle" font-size="13">D8</text><title>D8 disponível</title></g>
+<g><rect x="73" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="95.5" y="443" text-anchor="middle" font-size="13">E1</text><title>E1 disponível</title></g>
+<g><rect x="128" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="150.5" y="443" text-anchor="middle" font-size="13">E2</text><title>E2 disponível</title></g>
+<g><rect x="183" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="205.5" y="443" text-anchor="middle" font-size="13">E3</text><title>E3 disponível</title></g>
+<g><rect x="238" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="260.5" y="443" text-anchor="middle" font-size="13">E4</text><title>E4 disponível</title></g>
+<g><rect x="321" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="343.5" y="443" text-anchor="middle" font-size="13">E5</text><title>E5 disponível</title></g>
+<g><rect x="376" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="398.5" y="443" text-anchor="middle" font-size="13">E6</text><title>E6 disponível</title></g>
+<g><rect x="431" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="453.5" y="443" text-anchor="middle" font-size="13">E7</text><title>E7 disponível</title></g>
+<g><rect x="486" y="420" width="45" height="36" rx="4" fill="#fff" stroke="#475569"/><text x="508.5" y="443" text-anchor="middle" font-size="13">E8</text><title>E8 disponível</title></g>
+<text x="55" y="492" font-size="13" font-weight="bold">LEGENDA · ESTADOS DOS LUGARES</text>
+<rect x="57" y="515" width="22" height="22" rx="3" fill="#fff" stroke="#475569"/><text x="88" y="531" font-size="13">Disponível</text>
+<rect x="219" y="515" width="22" height="22" rx="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M224 525l4 4 8-8" fill="none" stroke="#1d4ed8" stroke-width="2"/><text x="250" y="531" font-size="13">Selecionado</text>
+<rect x="392" y="515" width="22" height="22" rx="3" fill="url(#occupied)" stroke="#475569"/><text x="423" y="531" font-size="13">Ocupado</text>
+<text x="635" y="155" font-size="13" font-weight="bold">RESUMO DA SELEÇÃO · RF04</text>
+<text x="635" y="200" font-size="22" font-weight="bold">0 de 4 selecionados</text>
+<rect x="635" y="218" width="230" height="57" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="649" y="251" font-size="13">Nenhum lugar selecionado.</text>
+<text x="635" y="308" font-size="13" font-weight="bold">AÇÕES · RF06 E RF07</text>
+<rect x="635" y="325" width="103" height="39" rx="5" fill="#fff" stroke="#475569"/>
+<text x="686.5" y="350" text-anchor="middle" font-size="14">Limpar</text>
+<rect x="752" y="325" width="113" height="39" rx="5" fill="#dbeafe" stroke="#475569"/>
+<text x="808.5" y="350" text-anchor="middle" font-size="14">Confirmar</text>
+<text x="635" y="410" font-size="13" font-weight="bold">AVISOS · RF03, RF05, RF07</text>
+<rect x="635" y="427" width="230" height="104" rx="6" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="650" y="452" font-size="13">Espaço para mensagens sobre</text><text x="650" y="472" font-size="13">ocupação, limite e confirmação.</text>
+<path d="M35 604 H885" stroke="#cbd5e1"/>
+<text x="35" y="628" font-size="13">Em telas estreitas, o resumo fica abaixo do mapa. Os códigos dos assentos permanecem visíveis.</text>
+</g></svg>
