@@ -1,16 +1,27 @@
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: #f1f5f4;
+  background: #f5f6f7;
   color: #182c26;
   font-family: system-ui, sans-serif;
 }
 .topo {
-  background: #163f36;
-  color: #fff;
-  padding: 2rem max(1rem, calc((100% - 62rem) / 2));
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem max(1rem, calc((100% - 62rem) / 2));
 }
 .topo p, .topo h1 { margin: 0 0 .35rem; }
+.navbar, .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+}
+.navbar {
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.navbar a { color: inherit; }
+.navbar .marca { font-weight: 700; }
 .pagina {
   display: flex;
   flex-wrap: wrap;
