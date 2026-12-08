@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva de lugares | Auditório</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <p>Evento acadêmico · Simulação</p>
+    <h1>Reserva de lugares</h1>
+    <p>Consulte a disposição dos assentos do auditório.</p>
+  </header>
+  <main class="pagina">
+    <section class="painel mapa" aria-labelledby="titulo-mapa">
+      <h2 id="titulo-mapa">Mapa do auditório</h2>
+      <p class="palco">Palco</p>
+      <div class="fileiras">
+      <div class="fileira" role="group" aria-label="Fileira A">
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="A1" aria-label="Assento A1: disponível" disabled>A1</button>
+          <button class="assento ocupado" type="button" data-assento="A2" aria-label="Assento A2: ocupado" disabled>A2</button>
+          <button class="assento" type="button" data-assento="A3" aria-label="Assento A3: disponível" disabled>A3</button>
+          <button class="assento" type="button" data-assento="A4" aria-label="Assento A4: disponível" disabled>A4</button>
+        </div>
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="A5" aria-label="Assento A5: disponível" disabled>A5</button>
+          <button class="assento" type="button" data-assento="A6" aria-label="Assento A6: disponível" disabled>A6</button>
+          <button class="assento" type="button" data-assento="A7" aria-label="Assento A7: disponível" disabled>A7</button>
+          <button class="assento" type="button" data-assento="A8" aria-label="Assento A8: disponível" disabled>A8</button>
+        </div>
+      </div>
+      <div class="fileira" role="group" aria-label="Fileira B">
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="B1" aria-label="Assento B1: disponível" disabled>B1</button>
+          <button class="assento" type="button" data-assento="B2" aria-label="Assento B2: disponível" disabled>B2</button>
+          <button class="assento" type="button" data-assento="B3" aria-label="Assento B3: disponível" disabled>B3</button>
+          <button class="assento ocupado" type="button" data-assento="B4" aria-label="Assento B4: ocupado" disabled>B4</button>
+        </div>
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="B5" aria-label="Assento B5: disponível" disabled>B5</button>
+          <button class="assento" type="button" data-assento="B6" aria-label="Assento B6: disponível" disabled>B6</button>
+          <button class="assento" type="button" data-assento="B7" aria-label="Assento B7: disponível" disabled>B7</button>
+          <button class="assento" type="button" data-assento="B8" aria-label="Assento B8: disponível" disabled>B8</button>
+        </div>
+      </div>
+      <div class="fileira" role="group" aria-label="Fileira C">
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="C1" aria-label="Assento C1: disponível" disabled>C1</button>
+          <button class="assento" type="button" data-assento="C2" aria-label="Assento C2: disponível" disabled>C2</button>
+          <button class="assento" type="button" data-assento="C3" aria-label="Assento C3: disponível" disabled>C3</button>
+          <button class="assento" type="button" data-assento="C4" aria-label="Assento C4: disponível" disabled>C4</button>
+        </div>
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="C5" aria-label="Assento C5: disponível" disabled>C5</button>
+          <button class="assento" type="button" data-assento="C6" aria-label="Assento C6: disponível" disabled>C6</button>
+          <button class="assento" type="button" data-assento="C7" aria-label="Assento C7: disponível" disabled>C7</button>
+          <button class="assento" type="button" data-assento="C8" aria-label="Assento C8: disponível" disabled>C8</button>
+        </div>
+      </div>
+      <div class="fileira" role="group" aria-label="Fileira D">
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="D1" aria-label="Assento D1: disponível" disabled>D1</button>
+          <button class="assento" type="button" data-assento="D2" aria-label="Assento D2: disponível" disabled>D2</button>
+          <button class="assento" type="button" data-assento="D3" aria-label="Assento D3: disponível" disabled>D3</button>
+          <button class="assento" type="button" data-assento="D4" aria-label="Assento D4: disponível" disabled>D4</button>
+        </div>
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="D5" aria-label="Assento D5: disponível" disabled>D5</button>
+          <button class="assento ocupado" type="button" data-assento="D6" aria-label="Assento D6: ocupado" disabled>D6</button>
+          <button class="assento" type="button" data-assento="D7" aria-label="Assento D7: disponível" disabled>D7</button>
+          <button class="assento" type="button" data-assento="D8" aria-label="Assento D8: disponível" disabled>D8</button>
+        </div>
+      </div>
+      <div class="fileira" role="group" aria-label="Fileira E">
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="E1" aria-label="Assento E1: disponível" disabled>E1</button>
+          <button class="assento" type="button" data-assento="E2" aria-label="Assento E2: disponível" disabled>E2</button>
+          <button class="assento" type="button" data-assento="E3" aria-label="Assento E3: disponível" disabled>E3</button>
+          <button class="assento" type="button" data-assento="E4" aria-label="Assento E4: disponível" disabled>E4</button>
+        </div>
+        <div class="bloco">
+          <button class="assento" type="button" data-assento="E5" aria-label="Assento E5: disponível" disabled>E5</button>
+          <button class="assento" type="button" data-assento="E6" aria-label="Assento E6: disponível" disabled>E6</button>
+          <button class="assento" type="button" data-assento="E7" aria-label="Assento E7: disponível" disabled>E7</button>
+          <button class="assento" type="button" data-assento="E8" aria-label="Assento E8: disponível" disabled>E8</button>
+        </div>
+      </div>
+      </div>
+      <ul class="legenda" aria-label="Legenda dos assentos">
+        <li><span class="amostra disponivel" aria-hidden="true"></span>Disponível</li>
+        <li><span class="amostra selecionado" aria-hidden="true">✓</span>Selecionado</li>
+        <li><span class="amostra ocupado" aria-hidden="true">×</span>Ocupado</li>
+      </ul>
+    </section>
+    <section class="painel resumo" aria-labelledby="titulo-resumo">
+      <h2 id="titulo-resumo">Sua seleção</h2>
+      <p><strong id="total-selecionados">0</strong> de 4 lugares</p>
+      <p id="assentos-selecionados">Nenhum lugar selecionado.</p>
+      <div class="acoes">
+        <button id="limpar" type="button" disabled>Limpar</button>
+        <button id="confirmar" type="button" disabled>Confirmar</button>
+      </div>
+      <p id="mensagem" role="status">Versão estática: a seleção será habilitada na etapa de JavaScript.</p>
+    </section>
+  </main>
+</body>
+</html>

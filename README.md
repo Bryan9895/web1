@@ -15,7 +15,7 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 
 - `docs/`: documento de requisitos, wireframe, planejamento JavaScript e relatório de testes.
 - `img/`: imagens usadas pela aplicação.
-- `index.html`, `style.css` e `script.js`: ficarão na raiz e serão adicionados durante as etapas de implementação.
+- `index.html`, `style.css` e `script.js`: ficam na raiz. A primeira versão inclui `index.html` e `style.css`; o `script.js` será adicionado na próxima etapa.
 
 ## Documentação do projeto
 
@@ -28,4 +28,4 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 
 GitHub Pages: ainda não publicado. O link da aplicação deve ser acrescentado aqui na entrega final.
 
-Status: documentação e roteiro de testes preparados. A implementação é a próxima etapa; ainda não houve execução dos testes.
+Status: primeira versão estática pronta (HTML e CSS). Seleção, confirmação e limpeza ainda não estão implementadas. Os testes funcionais de JavaScript permanecem pendentes.
