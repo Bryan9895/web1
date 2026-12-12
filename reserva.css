@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f6f7;
+  color: #182c26;
+  font-family: system-ui, sans-serif;
+}
+.topo {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem max(1rem, calc((100% - 62rem) / 2));
+}
+.topo p,
+.topo h1 {
+  margin: 0 0 0.35rem;
+}
+.navbar,
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+}
+.navbar {
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.navbar a {
+  color: inherit;
+}
+.navbar .marca {
+  font-weight: 700;
+}
+.pagina {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+  max-width: 64rem;
+  margin: auto;
+  padding: 1rem;
+}
+.painel {
+  min-width: 0;
+  padding: clamp(0.65rem, 2vw, 1.25rem);
+  border: 1px solid #d0dfd8;
+  border-radius: 0.8rem;
+  background: #fff;
+}
+.painel h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.2rem;
+}
+.mapa {
+  flex: 2 1 26rem;
+}
+.resumo {
+  flex: 1 1 15rem;
+}
+.palco {
+  padding: 0.45rem;
+  border-radius: 0.4rem;
+  background: #dbece4;
+  text-align: center;
+  font-weight: 700;
+}
+.fileiras {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.fileira {
+  display: flex;
+  justify-content: space-between;
+  gap: clamp(0.4rem, 3vw, 1.5rem);
+}
+.bloco {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  gap: clamp(0.15rem, 0.7vw, 0.4rem);
+}
+.assento {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 2.55rem;
+  padding: 0;
+  border: 1px solid #568679;
+  border-radius: 0.35rem;
+  background: #e0f2eb;
+  color: #163f36;
+  font: inherit;
+  font-size: clamp(0.62rem, 2vw, 0.88rem);
+  font-weight: 650;
+  opacity: 1;
+}
+.assento.ocupado {
+  text-decoration: line-through;
+}
+.ocupado {
+  background: #ffdcd3;
+  color: #742d24;
+  border-color: #a66156;
+}
+.selecionado {
+  background: #214ead;
+  color: #fff;
+  border-color: #214ead;
+}
+.disponivel {
+  background: #e0f2eb;
+  border-color: #568679;
+}
+.legenda,
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.legenda {
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+}
+.legenda li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.amostra {
+  display: inline-grid;
+  place-items: center;
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid;
+  border-radius: 0.2rem;
+}
+.acoes button {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+}
+#mensagem {
+  font-size: 0.9rem;
+}

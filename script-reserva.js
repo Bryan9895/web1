@@ -1,6 +1,22 @@
+const sessoes = new Map([
+  ["ainda-estou-aqui", "Ainda Estou Aqui · 14h"],
+  ["oppenheimer", "Oppenheimer · 17h"],
+  ["que-horas-ela-volta", "Que Horas Ela Volta? · 20h"],
+]);
+const sessao = sessoes.get(new URLSearchParams(location.search).get("sessao"));
+if (sessao) {
+  document.title = sessao + " | CinePass";
+  document.querySelector("#evento").textContent =
+    "Reserva de lugares · Simulação";
+  document.querySelector(".topo h1").textContent = sessao;
+}
+
 const LIMITE = 4;
 const assentos = document.querySelectorAll("[data-assento]");
-const ocupados = Array.from(document.querySelectorAll(".assento.ocupado"), (botao) => botao.dataset.assento);
+const ocupados = Array.from(
+  document.querySelectorAll(".assento.ocupado"),
+  (botao) => botao.dataset.assento,
+);
 const selecionados = [];
 
 const total = document.querySelector("#total-selecionados");
@@ -14,7 +30,11 @@ function atualizarTela() {
     const lugar = botao.dataset.assento;
     const ocupado = ocupados.includes(lugar);
     const selecionado = selecionados.includes(lugar);
-    const estado = ocupado ? "ocupado" : selecionado ? "selecionado" : "disponível";
+    const estado = ocupado
+      ? "ocupado"
+      : selecionado
+        ? "selecionado"
+        : "disponível";
 
     botao.classList.toggle("ocupado", ocupado);
     botao.classList.toggle("selecionado", selecionado);

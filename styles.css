@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.logo-lsd {
+  box-sizing: content-box;
+  width: 40px;
+  height: auto;
+  padding: 5px;
+  border-radius: 8px;
+  background: #171923;
+  vertical-align: middle;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #105b48;
+  font-weight: 800;
+  font-size: 1.55rem;
+  letter-spacing: -0.05em;
+}
+
+.pagina {
+  width: 100%;
+  padding-block: clamp(2rem, 6vh, 4rem);
+}
+
+section {
+  width: 100%;
+}
+h1 {
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  letter-spacing: -0.04em;
+}
+
+section > p {
+  color: #50635e;
+  margin: 0.45rem 0 1.8rem;
+}
+
+.filmes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.painel {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 12px #123e3010;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.painel h2 {
+  margin: 1.15rem 1.2rem 0.75rem;
+  flex: 1;
+  letter-spacing: -0.025em;
+  font-size: 1.3rem;
+}
+
+time {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: start;
+  margin-inline: 1.2rem;
+  padding: 0.28rem 0.7rem;
+  background: #e0f2eb;
+  color: #165743;
+  border-radius: 2rem;
+  font-weight: 650;
+}
+
+time::before {
+  content: "";
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  border: 2px solid;
+  background:
+    linear-gradient(currentColor, currentColor) center 28% / 2px 38% no-repeat,
+    linear-gradient(currentColor, currentColor) 75% center / 32% 2px no-repeat;
+}
+
+a {
+  margin: 1.2rem;
+  padding: 0.8rem 0.4rem;
+  background: #105b48;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 650;
+  border-radius: 0.5rem;
+}
+
+a:hover {
+  background: #093e31;
+}
+a:focus-visible {
+  outline: 3px solid #214ead;
+  outline-offset: 4px;
+}
+
+footer {
+  margin-top: auto;
+  padding: 1.4rem;
+  border-top: 1px solid #d0dfd8;
+  text-align: center;
+  font-weight: 650;
+  color: #50635e;
+}
+
+@media (max-width: 48rem) {
+  .pagina {
+    max-width: 28rem;
+  }
+  .filmes {
+    grid-template-columns: 1fr;
+  }
+}
