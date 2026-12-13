@@ -1,11 +1,11 @@
 const sessoes = new Map([
-  ["ainda-estou-aqui", "Ainda Estou Aqui · 14h"],
+  ["duna3", "Duna 3 · 14h"],
   ["oppenheimer", "Oppenheimer · 17h"],
-  ["que-horas-ela-volta", "Que Horas Ela Volta? · 20h"],
+  ["doomsday", "Doomsday · 20h"],
 ]);
 const sessao = sessoes.get(new URLSearchParams(location.search).get("sessao"));
 if (sessao) {
-  document.title = sessao + " | CinePass";
+  document.title = sessao + " | CineDragon";
   document.querySelector("#evento").textContent =
     "Reserva de lugares · Simulação";
   document.querySelector(".topo h1").textContent = sessao;

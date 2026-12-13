@@ -1,11 +1,11 @@
-# web1
+# CineDragon · Web1
 Desenvolvimento de Sites utilizando o material das aulas de Web1 do Instituto Federal do Ceará - Campus Maranguape com o professor Thomaz Maia
 
 ## Projeto final de Desenvolvimento Web I
 
 **Tema:** Sistema Web de Seleção e Reserva de Lugares.
 
-A aplicação vai simular, no navegador, a reserva de assentos para um evento. O usuário poderá consultar um mapa de lugares, selecionar ou desmarcar assentos disponíveis e identificar quais já estão ocupados. O projeto usará HTML, CSS e JavaScript puros, sem reservas reais.
+O CineDragon simula a reserva de assentos no cinema. A página inicial apresenta o projeto e as sessões de Duna 3 (14h), Oppenheimer (17h) e Doomsday (20h). Cada sessão leva ao mapa de 40 lugares, onde é possível selecionar até quatro assentos e confirmar uma reserva simulada. O projeto usa HTML, CSS e JavaScript puros, sem venda de ingressos.
 
 ## Integrante e responsabilidades
 
@@ -15,7 +15,8 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 
 - `docs/`: documento de requisitos, wireframe, planejamento JavaScript e relatório de testes.
 - `img/`: imagens usadas pela aplicação.
-- `index.html`, `style.css` e `script.js`: ficam na raiz. Abra `index.html` no navegador para testar a simulação.
+- `index.html` e `styles.css`: página inicial com apresentação, programação e créditos.
+- `reservar.html`, `reserva.css` e `script-reserva.js`: mapa de assentos e regras da simulação. Abra `index.html` para começar.
 
 ## Documentação do projeto
 
@@ -28,4 +29,4 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 
 GitHub Pages: ainda não publicado. O link da aplicação deve ser acrescentado aqui na entrega final.
 
-Status: seleção, limpeza e confirmação disponíveis. A simulação volta ao estado inicial ao recarregar a página. Os resultados da entrega de testes serão registrados no relatório.
+Status: página inicial e simulação integradas. O estado da reserva volta ao cenário inicial ao recarregar a página. A identidade visual foi inspirada no [portal do Laboratório de Sistemas e Dados](https://github.com/LabSisData/LSD-SITE).
