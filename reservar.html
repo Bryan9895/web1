@@ -4,23 +4,32 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Reserva de lugares | CineDragon</title>
+    <link rel="icon" href="img/logo-lsd.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="layout.css" />
     <link rel="stylesheet" href="reserva.css" />
     <script src="script-reserva.js" defer></script>
   </head>
-  <body>
-    <header class="topo" id="inicio">
-      <nav class="navbar" aria-label="Navegação principal">
-        <a class="marca" href="index.html">CineDragon</a>
+  <body class="reserva" id="inicio">
+    <a class="atalho" href="#conteudo">Ir para o conteúdo</a>
+    <header class="topo-site">
+      <nav class="container nav" aria-label="Navegação principal">
+        <a class="marca" href="index.html">
+          <img src="img/logo-lsd.svg" alt="" width="53" height="50" />
+          <span>CineDragon</span>
+        </a>
         <div class="nav-links">
+          <a href="index.html#filmes">Filmes</a>
           <a href="#titulo-mapa">Assentos</a>
           <a href="#titulo-resumo">Minha seleção</a>
         </div>
       </nav>
-      <p id="evento">Evento acadêmico · Simulação</p>
-      <h1>Reserva de lugares</h1>
-      <p>Consulte a disposição dos assentos do auditório.</p>
     </header>
-    <main class="pagina">
+    <section class="topo" aria-labelledby="titulo-sessao">
+      <p id="evento">Evento acadêmico · Simulação</p>
+      <h1 id="titulo-sessao">Reserva de lugares</h1>
+      <p>Consulte a disposição dos assentos do auditório.</p>
+    </section>
+    <main class="pagina" id="conteudo">
       <section class="painel mapa" aria-labelledby="titulo-mapa">
         <h2 id="titulo-mapa">Mapa do auditório</h2>
         <p class="palco">Palco</p>
@@ -452,5 +461,20 @@
         
       </section>
     </main>
+
+    <footer class="rodape" id="creditos">
+      <div class="container rodape-layout">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-lsd.svg" alt="" width="53" height="50" /><span>CineDragon</span></a>
+          <p>Projeto final de Desenvolvimento Web I<br />IFCE · Campus Maranguape</p>
+        </div>
+        <div>
+          <h2>Créditos</h2>
+          <p>Desenvolvimento: <a href="https://github.com/Bryan9895">Bryan William</a><br />
+            Professor: Thomaz Maia<br />
+            Referência visual e logo: <a href="https://github.com/LabSisData/LSD-SITE">Laboratório de Sistemas e Dados</a></p>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

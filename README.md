@@ -16,6 +16,7 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 - `docs/`: documento de requisitos, wireframe, planejamento JavaScript e relatório de testes.
 - `img/`: imagens usadas pela aplicação.
 - `index.html` e `styles.css`: página inicial com apresentação, programação e créditos.
+- `layout.css`: cabeçalho e rodapé compartilhados entre as duas páginas.
 - `reservar.html`, `reserva.css` e `script-reserva.js`: mapa de assentos e regras da simulação. Abra `index.html` para começar.
 
 ## Documentação do projeto
