@@ -40,68 +40,46 @@
               cliques.
             </p>
             <div class="botoes-hero">
-              <a class="botao botao-destaque" href="#filmes"
-                >Ver filmes <span aria-hidden="true">↓</span></a
-              >
-              <a class="botao botao-contorno" href="#sobre">Conhecer o projeto</a>
+              <a class="botao botao-destaque" href="#filmes">Ver filmes</a>
+              <a class="link-hero" href="#sobre">Conhecer o projeto</a>
             </div>
             <p class="nota-hero">Simulação acadêmica. Nenhum ingresso é vendido.</p>
           </div>
 
-          <div class="vitrine" aria-hidden="true">
-            <div class="vitrine-cartazes">
-              <img
-                src="img/duna3.jpg"
-                class="vitrine-lateral"
-                alt=""
-                width="180"
-                height="250"
-              />
-              <img
-                src="img/oppenheimer.jpg"
-                class="vitrine-central"
-                alt=""
-                width="200"
-                height="280"
-              />
-              <img
-                src="img/doomsday.jpg"
-                class="vitrine-lateral"
-                alt=""
-                width="180"
-                height="250"
-              />
-            </div>
-            <p><span></span> EM CARTAZ <span></span></p>
-          </div>
+          <aside class="programacao" aria-labelledby="programacao-titulo">
+            <h2 id="programacao-titulo">Horários da simulação</h2>
+            <ol>
+              <li><time datetime="14:00">14h</time><span>Duna 3</span></li>
+              <li><time datetime="17:00">17h</time><span>Oppenheimer</span></li>
+              <li><time datetime="20:00">20h</time><span>Doomsday</span></li>
+            </ol>
+          </aside>
         </div>
       </section>
 
       <section class="sobre secao" id="sobre" aria-labelledby="sobre-titulo">
         <div class="container">
-          <p class="rotulo">Sobre nós</p>
-          <h2 id="sobre-titulo">Do cartaz ao seu assento.</h2>
-          <p class="texto-secao">
-            O CineDragon nasceu como projeto de Desenvolvimento Web I no IFCE Campus
-            Maranguape. Criamos uma experiência que simula a escolha de uma sessão e a
-            reserva de lugares, da programação ao mapa da sala.
-          </p>
-
+          <div>
+            <p class="rotulo">Sobre nós</p>
+            <h2 id="sobre-titulo">Do cartaz ao seu assento</h2>
+            <p class="texto-secao">
+              O CineDragon é um projeto de Desenvolvimento Web I do IFCE Campus
+              Maranguape. Aqui você usa o mapa da sala para testar uma reserva de
+              cinema.
+            </p>
+          </div>
           <ol class="passos">
             <li>
-              <span aria-hidden="true">01</span>
-              <h3>Escolha a sessão</h3>
-              <p>Confira os filmes e os horários da programação.</p>
+              <strong>Escolha uma sessão</strong>
+              <p>Confira os filmes e horários.</p>
             </li>
             <li>
-              <span aria-hidden="true">02</span>
-              <h3>Encontre seu lugar</h3>
-              <p>Veja quais assentos estão livres e selecione até quatro.</p>
+              <strong>Selecione seus lugares</strong>
+              <p>Escolha até quatro assentos livres no mapa.</p>
             </li>
             <li>
-              <span aria-hidden="true">03</span>
-              <h3>Confirme a simulação</h3>
-              <p>Confira os lugares escolhidos e finalize sem pagar nada.</p>
+              <strong>Confirme a reserva</strong>
+              <p>Revise a seleção antes de confirmar a simulação.</p>
             </li>
           </ol>
         </div>
@@ -129,10 +107,10 @@
                 <time datetime="14:00">Sessão · 14h</time>
                 <h3>Duna 3</h3>
                 <a
-                  class="botao botao-reserva"
+                  class="botao-reserva"
                   href="reservar.html?sessao=duna3"
                   aria-label="Escolher assentos para Duna 3 às 14h"
-                  >Escolher assentos <span aria-hidden="true">→</span></a
+                  >Escolher assentos</a
                 >
               </div>
             </article>
@@ -149,10 +127,10 @@
                 <time datetime="17:00">Sessão · 17h</time>
                 <h3>Oppenheimer</h3>
                 <a
-                  class="botao botao-reserva"
+                  class="botao-reserva"
                   href="reservar.html?sessao=oppenheimer"
                   aria-label="Escolher assentos para Oppenheimer às 17h"
-                  >Escolher assentos <span aria-hidden="true">→</span></a
+                  >Escolher assentos</a
                 >
               </div>
             </article>
@@ -169,10 +147,10 @@
                 <time datetime="20:00">Sessão · 20h</time>
                 <h3>Doomsday</h3>
                 <a
-                  class="botao botao-reserva"
+                  class="botao-reserva"
                   href="reservar.html?sessao=doomsday"
                   aria-label="Escolher assentos para Doomsday às 20h"
-                  >Escolher assentos <span aria-hidden="true">→</span></a
+                  >Escolher assentos</a
                 >
               </div>
             </article>
