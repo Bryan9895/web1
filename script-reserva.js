@@ -6,8 +6,7 @@ const sessoes = new Map([
 const sessao = sessoes.get(new URLSearchParams(location.search).get("sessao"));
 if (sessao) {
   document.title = sessao + " | CineDragon";
-  document.querySelector("#evento").textContent =
-    "Reserva de lugares · Simulação";
+  document.querySelector("#evento").textContent = "Reserva de lugares · Simulação";
   document.querySelector(".topo h1").textContent = sessao;
 }
 
@@ -30,11 +29,7 @@ function atualizarTela() {
     const lugar = botao.dataset.assento;
     const ocupado = ocupados.includes(lugar);
     const selecionado = selecionados.includes(lugar);
-    const estado = ocupado
-      ? "ocupado"
-      : selecionado
-        ? "selecionado"
-        : "disponível";
+    const estado = ocupado ? "ocupado" : selecionado ? "selecionado" : "disponível";
 
     botao.classList.toggle("ocupado", ocupado);
     botao.classList.toggle("selecionado", selecionado);

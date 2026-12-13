@@ -5,21 +5,71 @@
   --ouro: #ffcf68;
   --gelo: #d5ddef;
 }
-.container { width: min(100% - 2.25rem, 69rem); margin-inline: auto; }
-.atalho {
-  position: absolute; inset: .55rem auto auto .55rem; z-index: 5; transform: translateY(-160%);
-  background: var(--ouro); color: var(--noite); padding: .65rem 1rem; border-radius: .5rem;
+.container {
+  width: min(100% - 2.25rem, 69rem);
+  margin-inline: auto;
 }
-.atalho:focus { transform: none; }
-.topo-site { background: var(--noite-profunda); color: #fff; }
-.nav { min-height: 4.65rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; }
-.marca { color: inherit; display: inline-flex; gap: .65rem; align-items: center; text-decoration: none; font-size: 1.2rem; font-weight: 800; }
-.marca img { width: 2.15rem; height: auto; flex: none; }
-.nav-links { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem clamp(.55rem, 2vw, 1.4rem); }
-.nav-links a { color: var(--gelo); padding: .55rem .1rem; text-decoration: none; font-size: .93rem; font-weight: 600; }
-.nav-links a:hover { text-decoration: underline; text-underline-offset: .32em; color: white; }
+.atalho {
+  position: absolute;
+  inset: 0.55rem auto auto 0.55rem;
+  z-index: 5;
+  transform: translateY(-160%);
+  background: var(--ouro);
+  color: var(--noite);
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+}
+.atalho:focus {
+  transform: none;
+}
+.topo-site {
+  background: var(--noite-profunda);
+  color: #fff;
+}
+.nav {
+  min-height: 4.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+.marca {
+  color: inherit;
+  display: inline-flex;
+  gap: 0.65rem;
+  align-items: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.marca img {
+  width: 2.15rem;
+  height: auto;
+  flex: none;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.1rem clamp(0.55rem, 2vw, 1.4rem);
+}
+.nav-links a {
+  color: var(--gelo);
+  padding: 0.55rem 0.1rem;
+  text-decoration: none;
+  font-size: 0.93rem;
+  font-weight: 600;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.32em;
+  color: white;
+}
 
-.topo-site a:focus-visible, .rodape a:focus-visible, .atalho:focus-visible {
+.topo-site a:focus-visible,
+.rodape a:focus-visible,
+.atalho:focus-visible {
   outline: 3px solid var(--ouro);
   outline-offset: 4px;
 }
@@ -32,16 +82,49 @@
   transform: translateX(-50%);
   pointer-events: none;
 }
-.rodape img { display: block; max-width: 100%; }
-.rodape :is(h2, p) { margin: 0; }
-.rodape { position: relative; overflow: hidden; background: var(--noite); color: white; padding: clamp(3.2rem, 7vw, 5.1rem) 0 2.2rem; }
-.rodape::before { top: -1px; height: clamp(1.2rem, 3.2vw, 2.2rem); border-radius: 0 0 53% 55% / 0 0 100% 100%; background: var(--cor-acima-rodape, #ebeef4); }
-.rodape-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.15rem 2rem; }
-.rodape p { margin-top: .6rem; color: var(--gelo); font-size: .92rem; }
-.rodape h2 { font-size: 1.15rem; }
-.rodape p a { color: var(--ouro); text-underline-offset: .15em; }
+.rodape img {
+  display: block;
+  max-width: 100%;
+}
+.rodape :is(h2, p) {
+  margin: 0;
+}
+.rodape {
+  position: relative;
+  overflow: hidden;
+  background: var(--noite);
+  color: white;
+  padding: clamp(3.2rem, 7vw, 5.1rem) 0 2.2rem;
+}
+.rodape::before {
+  top: -1px;
+  height: clamp(1.2rem, 3.2vw, 2.2rem);
+  border-radius: 0 0 53% 55% / 0 0 100% 100%;
+  background: var(--cor-acima-rodape, #ebeef4);
+}
+.rodape-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem 2rem;
+}
+.rodape p {
+  margin-top: 0.6rem;
+  color: var(--gelo);
+  font-size: 0.92rem;
+}
+.rodape h2 {
+  font-size: 1.15rem;
+}
+.rodape p a {
+  color: var(--ouro);
+  text-underline-offset: 0.15em;
+}
 
 @media (max-width: 42rem) {
-  .nav { padding-block: .5rem; }
-  .rodape-layout { grid-template-columns: 1fr; }
+  .nav {
+    padding-block: 0.5rem;
+  }
+  .rodape-layout {
+    grid-template-columns: 1fr;
+  }
 }
