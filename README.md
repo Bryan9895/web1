@@ -28,6 +28,6 @@ O projeto é individual. **Bryan William** ([@Bryan9895](https://github.com/Brya
 
 ## Publicação
 
-GitHub Pages: ainda não publicado. O link da aplicação deve ser acrescentado aqui na entrega final.
+**Site publicado:** [Abrir o CineDragon no GitHub Pages](https://bryan9895.github.io/web1/).
 
 Status: página inicial e simulação integradas. O estado da reserva volta ao cenário inicial ao recarregar a página. A identidade visual foi inspirada no [portal do Laboratório de Sistemas e Dados](https://github.com/LabSisData/LSD-SITE).
